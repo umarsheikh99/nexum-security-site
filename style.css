@@ -1,0 +1,8 @@
+
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header { background: black; padding: 1rem; display: flex; align-items: center; justify-content: space-between; }
+.logo { width: 140px; }
+nav ul { list-style: none; display: flex; gap: 1rem; margin: 0; padding: 0; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+.hero { background: #111; color: white; text-align: center; padding: 3rem 1rem; }
+footer { background: #222; color: white; text-align: center; padding: 1rem; font-size: 0.8rem; }
